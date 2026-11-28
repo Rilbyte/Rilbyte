@@ -28,9 +28,8 @@ Saya adalah mahasiswa dan peneliti di bidang Teknik Informatika di **Universitas
 
 ### 📫 Terhubung dengan Saya
 - **Lokasi:** Lubuklinggau, Sumatera Selatan, Indonesia
-- **LinkedIn:** [://linkedin.com](https://linkedin.com)
-- **Google Scholar:** [Profil Google Scholar Anda](https://google.com)
-- **Email:** emailanda@contoh.com
+- **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/ariel-pratama-783812292/)
+- **Google Scholar:** [Profil Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=id&user=SNePzgUAAAAJ)
 
 <!--
 **Rilbyte/Rilbyte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
