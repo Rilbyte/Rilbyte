@@ -1,9 +1,36 @@
-
 ![Ariel Pratama](img/github-header-banner.png)
 
 <p align="center">
   <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif">
 </p>
+# Hi there, I'm Ariel Pratama 👋
+
+**Informatics Student & Researcher | Universitas Bina Insan (Lubuklinggau, Indonesia)**
+
+Saya adalah mahasiswa dan peneliti di bidang Teknik Informatika di **Universitas Bina Insan**, Lubuklinggau, Sumatera Selatan. Saya memiliki ketertarikan khusus pada pengembangan sistem informasi cerdas, pemetaan spasial berbasis mobile (*Mobile-Spatial Systems*), serta sistem pendukung keputusan (*Decision Support Systems*) untuk pemberdayaan UMKM dan solusi digital lokal.
+
+---
+
+### 🔬 Fokus Penelitian & Minat Teknologi
+- **Mobile & Spatial Information Systems** (GIS, pemetaan digital)
+- **Decision Support Systems (DSS)**
+- **Web & Mobile Application Development**
+- **Data Analysis & Software Engineering**
+
+---
+
+### 📄 Publikasi Terpilih
+- **Intelligent Mobile-Spatial System for Small Business Digital...**  
+  *Department of Informatics, Faculty of Engineering, Universitas Bina Insan (2026)*  
+  Pengembangan sistem informasi spasial cerdas dan pendukung keputusan untuk mendukung digitalisasi UMKM di Kota Lubuklinggau.
+
+---
+
+### 📫 Terhubung dengan Saya
+- **Lokasi:** Lubuklinggau, Sumatera Selatan, Indonesia
+- **LinkedIn:** [://linkedin.com](https://linkedin.com)
+- **Google Scholar:** [Profil Google Scholar Anda](https://google.com)
+- **Email:** emailanda@contoh.com
 
 <!--
 **Rilbyte/Rilbyte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
